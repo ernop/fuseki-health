@@ -8,7 +8,7 @@
     },
     "disk": {
       "changed_at": 1795428823,
-      "notified_at": 1796681697,
+      "notified_at": 1796703953,
       "problem": "tpbeta disk space is LOW",
       "status": "down"
     }
